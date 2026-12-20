@@ -2,7 +2,6 @@ from django.db import models
 from django.conf import settings
 from common.models import TimeStampedModel
 
-
 class GameSession(TimeStampedModel):
     user = models.ForeignKey(settings.AUTH_USER_MODEL, verbose_name="Пользовательская сессия", on_delete=models.CASCADE)
     game_state = models.JSONField(default=dict)
