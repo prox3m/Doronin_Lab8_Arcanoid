@@ -21,6 +21,8 @@ class Leaderboard(TimeStampedModel):
     user = models.ForeignKey(settings.AUTH_USER_MODEL, verbose_name="Пользователь таблицы лидеров", on_delete=models.CASCADE)
     score = models.PositiveIntegerField()
     rank = models.PositiveIntegerField()
+    date_achieved = models.DateTimeField(auto_now=False, auto_now_add=True)
+    
     
     class Meta:
         ordering = ['-score']
