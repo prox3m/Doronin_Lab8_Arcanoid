@@ -1,0 +1,1487 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$CsRUoUNe47bzWz2K7TvtWF$mBKESjqDOqXMeV+bi8orhUOnTucDVGSkvIO1HnVhUQM=",
+    "last_login": "2026-12-20T21:38:52.329Z",
+    "is_superuser": true,
+    "username": "doron",
+    "first_name": "",
+    "last_name": "",
+    "email": "doronindima997@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-20T16:42:40.844Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$oQFfP3knbUqJUY9foO2DQC$lL4/74V2J+tYR3N+1jADKkJezRLJ8pm50QMbr9kHtXY=",
+    "last_login": "2026-12-20T21:39:36Z",
+    "is_superuser": false,
+    "username": "prox3m-user",
+    "first_name": "dmitriy",
+    "last_name": "doronin",
+    "email": "test@example.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-20T21:38:33Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$ERdgbzdeqTYzrhSml8MaWp$x1vOZZiMLeJBuqTm/WQSmPbIP6RKY/Bnoz1KCUEuEvk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "achievement_test_user",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-26T19:37:00.579Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$Fxk70h1kpCssjTvluOoQF0$yEwZCFhVgVQzH/zHFv4VTu+4P5ci5L5T0IOMbMn1FNg=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "integration_test_user",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-26T19:50:16.560Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "achievement_api_user1",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-26T20:00:53.074Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "achievement_api_user2",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-26T20:00:53.085Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "leaderboard_test_user",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-26T20:27:15.837Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "leaderboard_integration_user",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-26T20:30:09.503Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "leaderboard_api_top",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-26T20:39:46.745Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "leaderboard_api_second",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-26T20:39:46.758Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "leaderboard_api_third",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-26T20:39:46.764Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "leaderboard_api_last",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-26T20:39:46.770Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.userprofile",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-12-26T11:22:05.753Z",
+    "updated_at": "2026-12-26T11:32:41.277Z",
+    "user": [
+      "doron"
+    ],
+    "avatar": "",
+    "bio": "",
+    "date_of_birth": "2006-08-17",
+    "total_points": 260
+  }
+},
+{
+  "model": "accounts.userprofile",
+  "pk": 2,
+  "fields": {
+    "created_at": "2026-12-26T19:37:01.100Z",
+    "updated_at": "2026-12-26T19:37:01.100Z",
+    "user": [
+      "achievement_test_user"
+    ],
+    "avatar": "",
+    "bio": "",
+    "date_of_birth": null,
+    "total_points": 180
+  }
+},
+{
+  "model": "accounts.userprofile",
+  "pk": 3,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.087Z",
+    "updated_at": "2026-12-26T19:50:17.087Z",
+    "user": [
+      "integration_test_user"
+    ],
+    "avatar": "",
+    "bio": "",
+    "date_of_birth": null,
+    "total_points": 420
+  }
+},
+{
+  "model": "accounts.userprofile",
+  "pk": 4,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.521Z",
+    "updated_at": "2026-12-26T20:30:09.521Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "avatar": "",
+    "bio": "",
+    "date_of_birth": null,
+    "total_points": 440
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-12-21T07:14:47.948Z",
+    "updated_at": "2026-12-21T07:15:48.355Z",
+    "user": [
+      "doron"
+    ],
+    "game_state": {},
+    "score": 100,
+    "level": 2,
+    "levels_completed": 1,
+    "breakables": 10,
+    "time_played": "00:02:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 2,
+  "fields": {
+    "created_at": "2026-12-26T10:46:39.672Z",
+    "updated_at": "2026-12-26T10:46:39.672Z",
+    "user": [
+      "doron"
+    ],
+    "game_state": {},
+    "score": 100,
+    "level": 2,
+    "levels_completed": 1,
+    "breakables": 10,
+    "time_played": "00:05:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 3,
+  "fields": {
+    "created_at": "2026-12-26T10:52:00.258Z",
+    "updated_at": "2026-12-26T10:52:00.258Z",
+    "user": [
+      "doron"
+    ],
+    "game_state": {},
+    "score": 100,
+    "level": 2,
+    "levels_completed": 1,
+    "breakables": 10,
+    "time_played": "00:05:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 4,
+  "fields": {
+    "created_at": "2026-12-26T11:20:10.335Z",
+    "updated_at": "2026-12-26T11:20:10.335Z",
+    "user": [
+      "doron"
+    ],
+    "game_state": {},
+    "score": 0,
+    "level": 1,
+    "levels_completed": 0,
+    "breakables": 0,
+    "time_played": "00:05:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 5,
+  "fields": {
+    "created_at": "2026-12-26T11:22:05.801Z",
+    "updated_at": "2026-12-26T11:22:05.801Z",
+    "user": [
+      "doron"
+    ],
+    "game_state": {},
+    "score": 0,
+    "level": 1,
+    "levels_completed": 0,
+    "breakables": 0,
+    "time_played": "00:05:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 6,
+  "fields": {
+    "created_at": "2026-12-26T11:23:29.349Z",
+    "updated_at": "2026-12-26T11:23:29.349Z",
+    "user": [
+      "doron"
+    ],
+    "game_state": {},
+    "score": 400,
+    "level": 2,
+    "levels_completed": 2,
+    "breakables": 40,
+    "time_played": "00:05:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 7,
+  "fields": {
+    "created_at": "2026-12-26T19:37:01.121Z",
+    "updated_at": "2026-12-26T19:37:01.121Z",
+    "user": [
+      "achievement_test_user"
+    ],
+    "game_state": {},
+    "score": 150,
+    "level": 2,
+    "levels_completed": 2,
+    "breakables": 10,
+    "time_played": "00:05:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 8,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.134Z",
+    "updated_at": "2026-12-26T19:50:17.134Z",
+    "user": [
+      "integration_test_user"
+    ],
+    "game_state": {},
+    "score": 1200,
+    "level": 3,
+    "levels_completed": 3,
+    "breakables": 120,
+    "time_played": "00:10:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 9,
+  "fields": {
+    "created_at": "2026-12-26T20:27:15.846Z",
+    "updated_at": "2026-12-26T20:27:15.846Z",
+    "user": [
+      "leaderboard_test_user"
+    ],
+    "game_state": {},
+    "score": 500,
+    "level": 1,
+    "levels_completed": 0,
+    "breakables": 0,
+    "time_played": "00:01:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 10,
+  "fields": {
+    "created_at": "2026-12-26T20:27:15.860Z",
+    "updated_at": "2026-12-26T20:27:15.860Z",
+    "user": [
+      "leaderboard_test_user"
+    ],
+    "game_state": {},
+    "score": 800,
+    "level": 1,
+    "levels_completed": 0,
+    "breakables": 0,
+    "time_played": "00:01:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 11,
+  "fields": {
+    "created_at": "2026-12-26T20:27:15.876Z",
+    "updated_at": "2026-12-26T20:27:15.876Z",
+    "user": [
+      "leaderboard_test_user"
+    ],
+    "game_state": {},
+    "score": 600,
+    "level": 1,
+    "levels_completed": 0,
+    "breakables": 0,
+    "time_played": "00:01:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 12,
+  "fields": {
+    "created_at": "2026-12-26T20:27:15.882Z",
+    "updated_at": "2026-12-26T20:27:15.882Z",
+    "user": [
+      "leaderboard_test_user"
+    ],
+    "game_state": {},
+    "score": 1000,
+    "level": 1,
+    "levels_completed": 0,
+    "breakables": 0,
+    "time_played": "00:01:00",
+    "is_completed": false
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 13,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.544Z",
+    "updated_at": "2026-12-26T20:30:09.544Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "game_state": {},
+    "score": 1000,
+    "level": 1,
+    "levels_completed": 0,
+    "breakables": 0,
+    "time_played": "00:01:00",
+    "is_completed": false
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 14,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.551Z",
+    "updated_at": "2026-12-26T20:30:09.551Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "game_state": {},
+    "score": 500,
+    "level": 1,
+    "levels_completed": 0,
+    "breakables": 0,
+    "time_played": "00:01:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 15,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.655Z",
+    "updated_at": "2026-12-26T20:30:09.655Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "game_state": {},
+    "score": 800,
+    "level": 1,
+    "levels_completed": 0,
+    "breakables": 0,
+    "time_played": "00:01:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.gamesession",
+  "pk": 16,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.692Z",
+    "updated_at": "2026-12-26T20:30:09.692Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "game_state": {},
+    "score": 600,
+    "level": 1,
+    "levels_completed": 0,
+    "breakables": 0,
+    "time_played": "00:01:00",
+    "is_completed": true
+  }
+},
+{
+  "model": "game.processedgamesession",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-12-21T07:17:23.894Z",
+    "updated_at": "2026-12-21T07:17:23.894Z",
+    "session": 1
+  }
+},
+{
+  "model": "game.processedgamesession",
+  "pk": 2,
+  "fields": {
+    "created_at": "2026-12-26T10:46:39.738Z",
+    "updated_at": "2026-12-26T10:46:39.738Z",
+    "session": 2
+  }
+},
+{
+  "model": "game.processedgamesession",
+  "pk": 3,
+  "fields": {
+    "created_at": "2026-12-26T10:52:00.281Z",
+    "updated_at": "2026-12-26T10:52:00.281Z",
+    "session": 3
+  }
+},
+{
+  "model": "game.processedgamesession",
+  "pk": 4,
+  "fields": {
+    "created_at": "2026-12-26T11:22:05.812Z",
+    "updated_at": "2026-12-26T11:22:05.812Z",
+    "session": 5
+  }
+},
+{
+  "model": "game.processedgamesession",
+  "pk": 5,
+  "fields": {
+    "created_at": "2026-12-26T11:23:29.378Z",
+    "updated_at": "2026-12-26T11:23:29.378Z",
+    "session": 6
+  }
+},
+{
+  "model": "game.processedgamesession",
+  "pk": 6,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.236Z",
+    "updated_at": "2026-12-26T19:50:17.236Z",
+    "session": 8
+  }
+},
+{
+  "model": "game.processedgamesession",
+  "pk": 7,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.648Z",
+    "updated_at": "2026-12-26T20:30:09.649Z",
+    "session": 14
+  }
+},
+{
+  "model": "game.processedgamesession",
+  "pk": 8,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.686Z",
+    "updated_at": "2026-12-26T20:30:09.686Z",
+    "session": 15
+  }
+},
+{
+  "model": "game.processedgamesession",
+  "pk": 9,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.711Z",
+    "updated_at": "2026-12-26T20:30:09.711Z",
+    "session": 16
+  }
+},
+{
+  "model": "game.leaderboard",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-12-20T17:06:49.710Z",
+    "updated_at": "2026-12-20T17:06:49.710Z",
+    "user": [
+      "doron"
+    ],
+    "score": 1000,
+    "date_achieved": "2026-12-20T17:06:49.710Z"
+  }
+},
+{
+  "model": "game.leaderboard",
+  "pk": 2,
+  "fields": {
+    "created_at": "2026-12-26T20:27:15.853Z",
+    "updated_at": "2026-12-26T20:27:15.853Z",
+    "user": [
+      "leaderboard_test_user"
+    ],
+    "score": 800,
+    "date_achieved": "2026-12-26T20:27:15.868Z"
+  }
+},
+{
+  "model": "game.leaderboard",
+  "pk": 3,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.643Z",
+    "updated_at": "2026-12-26T20:30:09.644Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "score": 800,
+    "date_achieved": "2026-12-26T20:30:09.682Z"
+  }
+},
+{
+  "model": "game.leaderboard",
+  "pk": 4,
+  "fields": {
+    "created_at": "2026-12-26T20:39:46.778Z",
+    "updated_at": "2026-12-26T20:39:46.778Z",
+    "user": [
+      "leaderboard_api_top"
+    ],
+    "score": 2600,
+    "date_achieved": "2026-12-26T20:39:46.776Z"
+  }
+},
+{
+  "model": "game.leaderboard",
+  "pk": 5,
+  "fields": {
+    "created_at": "2026-12-26T20:39:46.785Z",
+    "updated_at": "2026-12-26T20:39:46.785Z",
+    "user": [
+      "leaderboard_api_second"
+    ],
+    "score": 2300,
+    "date_achieved": "2026-12-26T20:39:46.783Z"
+  }
+},
+{
+  "model": "game.leaderboard",
+  "pk": 6,
+  "fields": {
+    "created_at": "2026-12-26T20:39:46.791Z",
+    "updated_at": "2026-12-26T20:39:46.791Z",
+    "user": [
+      "leaderboard_api_third"
+    ],
+    "score": 2300,
+    "date_achieved": "2026-12-26T20:39:46.789Z"
+  }
+},
+{
+  "model": "game.leaderboard",
+  "pk": 7,
+  "fields": {
+    "created_at": "2026-12-26T20:39:46.796Z",
+    "updated_at": "2026-12-26T20:39:46.796Z",
+    "user": [
+      "leaderboard_api_last"
+    ],
+    "score": 2000,
+    "date_achieved": "2026-12-26T20:39:46.795Z"
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-12-20T16:50:21.023Z",
+    "updated_at": "2026-12-20T16:50:21.023Z",
+    "title": "Test-active",
+    "description": "Test achivement description",
+    "icon": "achievements/adasda.png",
+    "points": 100,
+    "is_active": true,
+    "achievement_type": "score",
+    "target_value": 1
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 2,
+  "fields": {
+    "created_at": "2026-12-20T16:50:45.188Z",
+    "updated_at": "2026-12-20T16:50:45.188Z",
+    "title": "Test-deactivated",
+    "description": "Test achivement description",
+    "icon": "achievements/sdfsdf.png",
+    "points": 50,
+    "is_active": false,
+    "achievement_type": "score",
+    "target_value": 1
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 3,
+  "fields": {
+    "created_at": "2026-12-26T19:37:01.107Z",
+    "updated_at": "2026-12-26T19:37:01.107Z",
+    "title": "TEST Очки",
+    "description": "Набрать 100 очков",
+    "icon": "test.png",
+    "points": 50,
+    "is_active": true,
+    "achievement_type": "score",
+    "target_value": 100
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 4,
+  "fields": {
+    "created_at": "2026-12-26T19:37:01.111Z",
+    "updated_at": "2026-12-26T19:37:01.111Z",
+    "title": "TEST Уровни",
+    "description": "Пройти 2 уровня",
+    "icon": "test.png",
+    "points": 30,
+    "is_active": true,
+    "achievement_type": "levels",
+    "target_value": 2
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 5,
+  "fields": {
+    "created_at": "2026-12-26T19:37:01.115Z",
+    "updated_at": "2026-12-26T19:37:01.115Z",
+    "title": "TEST Неактивное",
+    "description": "Набрать 1 очко",
+    "icon": "test.png",
+    "points": 999,
+    "is_active": false,
+    "achievement_type": "score",
+    "target_value": 1
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 6,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.124Z",
+    "updated_at": "2026-12-26T19:50:17.124Z",
+    "title": "INTEGRATION Очки",
+    "description": "Набрать 1000 очков",
+    "icon": "test.png",
+    "points": 100,
+    "is_active": true,
+    "achievement_type": "score",
+    "target_value": 1000
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 7,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.129Z",
+    "updated_at": "2026-12-26T19:50:17.129Z",
+    "title": "INTEGRATION Игрок",
+    "description": "Завершить 1 игровую сессию",
+    "icon": "test.png",
+    "points": 40,
+    "is_active": true,
+    "achievement_type": "sessions",
+    "target_value": 1
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 8,
+  "fields": {
+    "created_at": "2026-12-26T20:00:53.091Z",
+    "updated_at": "2026-12-26T20:00:53.091Z",
+    "title": "API Test Active",
+    "description": "Активное достижение для проверки API",
+    "icon": "test.png",
+    "points": 50,
+    "is_active": true,
+    "achievement_type": "score",
+    "target_value": 100
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 9,
+  "fields": {
+    "created_at": "2026-12-26T20:00:53.097Z",
+    "updated_at": "2026-12-26T20:00:53.097Z",
+    "title": "API Test Inactive",
+    "description": "Неактивное достижение для проверки API",
+    "icon": "test.png",
+    "points": 30,
+    "is_active": false,
+    "achievement_type": "levels",
+    "target_value": 5
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 10,
+  "fields": {
+    "created_at": "2026-12-26T20:02:02.917Z",
+    "updated_at": "2026-12-26T20:02:02.917Z",
+    "title": "API Test Active",
+    "description": "Активное достижение для проверки API",
+    "icon": "test.png",
+    "points": 50,
+    "is_active": true,
+    "achievement_type": "score",
+    "target_value": 100
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 11,
+  "fields": {
+    "created_at": "2026-12-26T20:02:02.928Z",
+    "updated_at": "2026-12-26T20:02:02.928Z",
+    "title": "API Test Inactive",
+    "description": "Неактивное достижение для проверки API",
+    "icon": "test.png",
+    "points": 30,
+    "is_active": false,
+    "achievement_type": "levels",
+    "target_value": 5
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 12,
+  "fields": {
+    "created_at": "2026-12-26T20:03:19.732Z",
+    "updated_at": "2026-12-26T20:03:19.732Z",
+    "title": "API Test Active",
+    "description": "Активное достижение для проверки API",
+    "icon": "test.png",
+    "points": 50,
+    "is_active": true,
+    "achievement_type": "score",
+    "target_value": 100
+  }
+},
+{
+  "model": "achivements.achievement",
+  "pk": 13,
+  "fields": {
+    "created_at": "2026-12-26T20:03:19.764Z",
+    "updated_at": "2026-12-26T20:03:19.764Z",
+    "title": "API Test Inactive",
+    "description": "Неактивное достижение для проверки API",
+    "icon": "test.png",
+    "points": 30,
+    "is_active": false,
+    "achievement_type": "levels",
+    "target_value": 5
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-12-20T16:59:42.584Z",
+    "updated_at": "2026-12-20T16:59:42.584Z",
+    "user": [
+      "doron"
+    ],
+    "achievement": 1,
+    "unlocked_at": "2026-12-20T16:59:42.584Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 2,
+  "fields": {
+    "created_at": "2026-12-26T19:37:01.137Z",
+    "updated_at": "2026-12-26T19:37:01.137Z",
+    "user": [
+      "achievement_test_user"
+    ],
+    "achievement": 3,
+    "unlocked_at": "2026-12-26T19:37:01.137Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 3,
+  "fields": {
+    "created_at": "2026-12-26T19:37:01.145Z",
+    "updated_at": "2026-12-26T19:37:01.145Z",
+    "user": [
+      "achievement_test_user"
+    ],
+    "achievement": 4,
+    "unlocked_at": "2026-12-26T19:37:01.145Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 4,
+  "fields": {
+    "created_at": "2026-12-26T19:37:01.154Z",
+    "updated_at": "2026-12-26T19:37:01.154Z",
+    "user": [
+      "achievement_test_user"
+    ],
+    "achievement": 1,
+    "unlocked_at": "2026-12-26T19:37:01.154Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 5,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.193Z",
+    "updated_at": "2026-12-26T19:50:17.193Z",
+    "user": [
+      "integration_test_user"
+    ],
+    "achievement": 7,
+    "unlocked_at": "2026-12-26T19:50:17.193Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 6,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.203Z",
+    "updated_at": "2026-12-26T19:50:17.203Z",
+    "user": [
+      "integration_test_user"
+    ],
+    "achievement": 6,
+    "unlocked_at": "2026-12-26T19:50:17.203Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 7,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.211Z",
+    "updated_at": "2026-12-26T19:50:17.211Z",
+    "user": [
+      "integration_test_user"
+    ],
+    "achievement": 3,
+    "unlocked_at": "2026-12-26T19:50:17.211Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 8,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.218Z",
+    "updated_at": "2026-12-26T19:50:17.218Z",
+    "user": [
+      "integration_test_user"
+    ],
+    "achievement": 4,
+    "unlocked_at": "2026-12-26T19:50:17.218Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 9,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.227Z",
+    "updated_at": "2026-12-26T19:50:17.227Z",
+    "user": [
+      "integration_test_user"
+    ],
+    "achievement": 1,
+    "unlocked_at": "2026-12-26T19:50:17.227Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 10,
+  "fields": {
+    "created_at": "2026-12-26T20:00:53.103Z",
+    "updated_at": "2026-12-26T20:00:53.103Z",
+    "user": [
+      "achievement_api_user1"
+    ],
+    "achievement": 8,
+    "unlocked_at": "2026-12-26T20:00:53.103Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 11,
+  "fields": {
+    "created_at": "2026-12-26T20:00:53.110Z",
+    "updated_at": "2026-12-26T20:00:53.110Z",
+    "user": [
+      "achievement_api_user2"
+    ],
+    "achievement": 9,
+    "unlocked_at": "2026-12-26T20:00:53.110Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 12,
+  "fields": {
+    "created_at": "2026-12-26T20:02:02.933Z",
+    "updated_at": "2026-12-26T20:02:02.933Z",
+    "user": [
+      "achievement_api_user1"
+    ],
+    "achievement": 10,
+    "unlocked_at": "2026-12-26T20:02:02.933Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 13,
+  "fields": {
+    "created_at": "2026-12-26T20:02:02.939Z",
+    "updated_at": "2026-12-26T20:02:02.939Z",
+    "user": [
+      "achievement_api_user2"
+    ],
+    "achievement": 11,
+    "unlocked_at": "2026-12-26T20:02:02.939Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 14,
+  "fields": {
+    "created_at": "2026-12-26T20:03:19.771Z",
+    "updated_at": "2026-12-26T20:03:19.771Z",
+    "user": [
+      "achievement_api_user1"
+    ],
+    "achievement": 12,
+    "unlocked_at": "2026-12-26T20:03:19.771Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 15,
+  "fields": {
+    "created_at": "2026-12-26T20:03:19.776Z",
+    "updated_at": "2026-12-26T20:03:19.776Z",
+    "user": [
+      "achievement_api_user2"
+    ],
+    "achievement": 13,
+    "unlocked_at": "2026-12-26T20:03:19.776Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 16,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.590Z",
+    "updated_at": "2026-12-26T20:30:09.590Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "achievement": 8,
+    "unlocked_at": "2026-12-26T20:30:09.590Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 17,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.599Z",
+    "updated_at": "2026-12-26T20:30:09.599Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "achievement": 10,
+    "unlocked_at": "2026-12-26T20:30:09.599Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 18,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.606Z",
+    "updated_at": "2026-12-26T20:30:09.606Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "achievement": 12,
+    "unlocked_at": "2026-12-26T20:30:09.606Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 19,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.615Z",
+    "updated_at": "2026-12-26T20:30:09.615Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "achievement": 7,
+    "unlocked_at": "2026-12-26T20:30:09.615Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 20,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.623Z",
+    "updated_at": "2026-12-26T20:30:09.623Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "achievement": 3,
+    "unlocked_at": "2026-12-26T20:30:09.623Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 21,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.632Z",
+    "updated_at": "2026-12-26T20:30:09.632Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "achievement": 1,
+    "unlocked_at": "2026-12-26T20:30:09.632Z"
+  }
+},
+{
+  "model": "achivements.userachievement",
+  "pk": 22,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.672Z",
+    "updated_at": "2026-12-26T20:30:09.672Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "achievement": 6,
+    "unlocked_at": "2026-12-26T20:30:09.672Z"
+  }
+},
+{
+  "model": "daily_quest.dailyquest",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-12-21T05:48:02.573Z",
+    "updated_at": "2026-12-21T05:48:02.574Z",
+    "title": "TNT",
+    "quest_type": "breakables",
+    "target_value": 50,
+    "description": "Разрушить 50 и более блоков за несколько игр",
+    "points": 100,
+    "is_active": true,
+    "last_processed_session": null
+  }
+},
+{
+  "model": "daily_quest.dailyquest",
+  "pk": 2,
+  "fields": {
+    "created_at": "2026-12-21T05:48:57.329Z",
+    "updated_at": "2026-12-21T05:48:57.329Z",
+    "title": "Геймер",
+    "quest_type": "levels",
+    "target_value": 3,
+    "description": "Пройдите 3 и более уровней",
+    "points": 60,
+    "is_active": true,
+    "last_processed_session": null
+  }
+},
+{
+  "model": "daily_quest.dailyquest",
+  "pk": 3,
+  "fields": {
+    "created_at": "2026-12-21T05:49:44.890Z",
+    "updated_at": "2026-12-21T05:49:44.890Z",
+    "title": "Нужно больше очков",
+    "quest_type": "score",
+    "target_value": 500,
+    "description": "Получить 150 и более очков за несколько игровых сессий",
+    "points": 100,
+    "is_active": true,
+    "last_processed_session": null
+  }
+},
+{
+  "model": "daily_quest.dailyquest",
+  "pk": 4,
+  "fields": {
+    "created_at": "2026-12-21T05:56:22.439Z",
+    "updated_at": "2026-12-21T05:56:22.439Z",
+    "title": "Я ненавижу эти блоки",
+    "quest_type": "breakables",
+    "target_value": 300,
+    "description": "Пора крушить! Разрушить более 300 блоков за несколько игровых сессий",
+    "points": 225,
+    "is_active": true,
+    "last_processed_session": null
+  }
+},
+{
+  "model": "daily_quest.dailyquest",
+  "pk": 5,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.094Z",
+    "updated_at": "2026-12-26T19:50:17.094Z",
+    "title": "TEST Набрать очки",
+    "quest_type": "score",
+    "target_value": 500,
+    "description": "Набрать 500 очков",
+    "points": 50,
+    "is_active": true,
+    "last_processed_session": null
+  }
+},
+{
+  "model": "daily_quest.dailyquest",
+  "pk": 6,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.099Z",
+    "updated_at": "2026-12-26T19:50:17.099Z",
+    "title": "TEST Пройти уровни",
+    "quest_type": "levels",
+    "target_value": 3,
+    "description": "Пройти 3 уровня",
+    "points": 30,
+    "is_active": true,
+    "last_processed_session": null
+  }
+},
+{
+  "model": "daily_quest.dailyquest",
+  "pk": 7,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.104Z",
+    "updated_at": "2026-12-26T19:50:17.104Z",
+    "title": "TEST Разрушитель",
+    "quest_type": "breakables",
+    "target_value": 100,
+    "description": "Разбить 100 блоков",
+    "points": 20,
+    "is_active": true,
+    "last_processed_session": null
+  }
+},
+{
+  "model": "daily_quest.dailyquest",
+  "pk": 8,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.528Z",
+    "updated_at": "2026-12-26T20:30:09.533Z",
+    "title": "TEST Leaderboard integration",
+    "quest_type": "score",
+    "target_value": 10000,
+    "description": "Тестовое задание для интеграции",
+    "points": 10,
+    "is_active": true,
+    "last_processed_session": null
+  }
+},
+{
+  "model": "daily_quest.userdailyquest",
+  "pk": 1,
+  "fields": {
+    "created_at": "2026-12-21T05:59:48.072Z",
+    "updated_at": "2026-12-21T05:59:48.072Z",
+    "user": [
+      "doron"
+    ],
+    "quest": 4,
+    "assigned_at": "2026-12-21T05:59:48.072Z",
+    "progress": 10,
+    "is_completed": false,
+    "completed_at": null
+  }
+},
+{
+  "model": "daily_quest.userdailyquest",
+  "pk": 2,
+  "fields": {
+    "created_at": "2026-12-21T05:59:48.099Z",
+    "updated_at": "2026-12-21T05:59:48.099Z",
+    "user": [
+      "doron"
+    ],
+    "quest": 3,
+    "assigned_at": "2026-12-21T05:59:48.099Z",
+    "progress": 100,
+    "is_completed": false,
+    "completed_at": null
+  }
+},
+{
+  "model": "daily_quest.userdailyquest",
+  "pk": 3,
+  "fields": {
+    "created_at": "2026-12-21T05:59:48.111Z",
+    "updated_at": "2026-12-21T05:59:48.112Z",
+    "user": [
+      "doron"
+    ],
+    "quest": 1,
+    "assigned_at": "2026-12-21T05:59:48.112Z",
+    "progress": 10,
+    "is_completed": false,
+    "completed_at": null
+  }
+},
+{
+  "model": "daily_quest.userdailyquest",
+  "pk": 4,
+  "fields": {
+    "created_at": "2026-12-26T10:52:00.233Z",
+    "updated_at": "2026-12-26T10:52:00.233Z",
+    "user": [
+      "doron"
+    ],
+    "quest": 1,
+    "assigned_at": "2026-12-26T10:52:00.233Z",
+    "progress": 50,
+    "is_completed": true,
+    "completed_at": "2026-12-26T11:23:29.369Z"
+  }
+},
+{
+  "model": "daily_quest.userdailyquest",
+  "pk": 5,
+  "fields": {
+    "created_at": "2026-12-26T10:52:00.239Z",
+    "updated_at": "2026-12-26T10:52:00.239Z",
+    "user": [
+      "doron"
+    ],
+    "quest": 2,
+    "assigned_at": "2026-12-26T10:52:00.239Z",
+    "progress": 3,
+    "is_completed": true,
+    "completed_at": "2026-12-26T11:23:29.365Z"
+  }
+},
+{
+  "model": "daily_quest.userdailyquest",
+  "pk": 6,
+  "fields": {
+    "created_at": "2026-12-26T10:52:00.244Z",
+    "updated_at": "2026-12-26T10:52:00.244Z",
+    "user": [
+      "doron"
+    ],
+    "quest": 3,
+    "assigned_at": "2026-12-26T10:52:00.244Z",
+    "progress": 500,
+    "is_completed": true,
+    "completed_at": "2026-12-26T11:23:29.361Z"
+  }
+},
+{
+  "model": "daily_quest.userdailyquest",
+  "pk": 7,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.109Z",
+    "updated_at": "2026-12-26T19:50:17.109Z",
+    "user": [
+      "integration_test_user"
+    ],
+    "quest": 5,
+    "assigned_at": "2026-12-26T19:50:17.109Z",
+    "progress": 500,
+    "is_completed": true,
+    "completed_at": "2026-12-26T19:50:17.172Z"
+  }
+},
+{
+  "model": "daily_quest.userdailyquest",
+  "pk": 8,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.114Z",
+    "updated_at": "2026-12-26T19:50:17.114Z",
+    "user": [
+      "integration_test_user"
+    ],
+    "quest": 6,
+    "assigned_at": "2026-12-26T19:50:17.114Z",
+    "progress": 3,
+    "is_completed": true,
+    "completed_at": "2026-12-26T19:50:17.166Z"
+  }
+},
+{
+  "model": "daily_quest.userdailyquest",
+  "pk": 9,
+  "fields": {
+    "created_at": "2026-12-26T19:50:17.119Z",
+    "updated_at": "2026-12-26T19:50:17.119Z",
+    "user": [
+      "integration_test_user"
+    ],
+    "quest": 7,
+    "assigned_at": "2026-12-26T19:50:17.119Z",
+    "progress": 100,
+    "is_completed": true,
+    "completed_at": "2026-12-26T19:50:17.161Z"
+  }
+},
+{
+  "model": "daily_quest.userdailyquest",
+  "pk": 10,
+  "fields": {
+    "created_at": "2026-12-26T20:30:09.538Z",
+    "updated_at": "2026-12-26T20:30:09.538Z",
+    "user": [
+      "leaderboard_integration_user"
+    ],
+    "quest": 8,
+    "assigned_at": "2026-12-26T20:30:09.538Z",
+    "progress": 1900,
+    "is_completed": false,
+    "completed_at": null
+  }
+}
+]

@@ -23,4 +23,4 @@ class LeaderboardView(viewsets.ReadOnlyModelViewSet):
     permission_classes = [permissions.IsAuthenticated]
 
     def get_queryset(self):
-        return Leaderboard.objects.all().order_by('-score')
+        return Leaderboard.objects.select_related('user').order_by('-score', 'date_achieved')
