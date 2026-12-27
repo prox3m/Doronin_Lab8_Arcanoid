@@ -28,3 +28,6 @@ Thumbs.db
 
 note.txt
 note.md
+node_modules/
+dist/
+.vite/

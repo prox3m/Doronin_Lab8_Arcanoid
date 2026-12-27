@@ -46,3 +46,11 @@ class UserProfileSerializer(serializers.ModelSerializer):
         model = UserProfile
         fields = ('id', 'username', 'avatar', 'bio', 'date_of_birth', 'total_points', 'created_at', 'updated_at')
         read_only_fields = ('id', 'username', 'total_points', 'created_at', 'updated_at')
+
+class PublicUserProfileSerializer(serializers.ModelSerializer):
+    username = serializers.CharField(source='user.username', read_only=True)
+
+    class Meta:
+        model = UserProfile
+        fields = ('username', 'avatar', 'bio', 'total_points', 'created_at')
+        read_only_fields = fields

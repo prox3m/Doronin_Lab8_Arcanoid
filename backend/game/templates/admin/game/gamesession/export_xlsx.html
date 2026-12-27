@@ -1,0 +1,20 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<div id="content-main">
+  <h1>Экспорт игровых сессий в XLSX</h1>
+  <p>Выбери столбцы, которые должны попасть в Excel-отчёт. Экспортируются игровые сессии, доступные администратору.</p>
+  {% if error %}<p class="errornote">{{ error }}</p>{% endif %}
+  <form method="post">
+    {% csrf_token %}
+    <fieldset class="module aligned">
+      {% for key, column in columns.items %}
+        <div class="form-row">
+          <label><input type="checkbox" name="fields" value="{{ key }}" {% if key in selected_fields %}checked{% endif %}> {{ column.0 }}</label>
+        </div>
+      {% endfor %}
+    </fieldset>
+    <div class="submit-row"><input type="submit" value="Скачать XLSX" class="default"></div>
+  </form>
+  <p><a href="{% url 'admin:game_gamesession_changelist' %}">Вернуться к игровым сессиям</a></p>
+</div>
+{% endblock %}

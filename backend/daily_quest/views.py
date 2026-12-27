@@ -1,6 +1,7 @@
 from .serializers import DailyQuestSerializer, UserDailyQuestSerializer
 from rest_framework import permissions, viewsets, generics
 from rest_framework.response import Response
+from rest_framework.exceptions import ValidationError
 from .models import DailyQuest, UserDailyQuest
 from .services import assign_daily_quests
 
@@ -25,6 +26,9 @@ class AssignDailyQuestView(generics.GenericAPIView):
     permission_classes = [permissions.IsAuthenticated]
 
     def post(self, request, *args, **kwargs):
-        daily_quests = assign_daily_quests(self.request.user)
+        try:
+            daily_quests = assign_daily_quests(self.request.user)
+        except ValueError as error:
+            raise ValidationError({'detail': str(error)})
         serializer = self.get_serializer(daily_quests, many=True)
         return Response(serializer.data)
